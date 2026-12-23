@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://bdqlggi8njgv6"]
+
+[ext_resource type="Script" uid="uid://dlssryikymber" path="res://Scenes/main.gd" id="1_jjgbg"]
+
+[node name="Main" type="Node3D" unique_id=536566325]
+script = ExtResource("1_jjgbg")
+
+[node name="Players" type="Node3D" parent="." unique_id=679037658]
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=267147765]
+
+[node name="Control" type="Control" parent="UI" unique_id=1041464783]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CenterContainer" type="CenterContainer" parent="UI/Control" unique_id=1564010833]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2.0
+offset_top = -3.0
+offset_right = 2.0
+offset_bottom = -3.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="UI/Control/CenterContainer" unique_id=1968699072]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="UI/Control/CenterContainer/PanelContainer" unique_id=154293166]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="UI/Control/CenterContainer/PanelContainer/VBoxContainer" unique_id=1850196146]
+layout_mode = 2
+theme_override_font_sizes/font_size = 81
+text = "JUMP TO SURVIVE"
+
+[node name="IPInput" type="LineEdit" parent="UI/Control/CenterContainer/PanelContainer/VBoxContainer" unique_id=908252464]
+layout_mode = 2
+theme_override_font_sizes/font_size = 44
+placeholder_text = "put the ip of frend "
+
+[node name="HostButton" type="Button" parent="UI/Control/CenterContainer/PanelContainer/VBoxContainer" unique_id=1275593067]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = "HOST GAME"
+
+[node name="JoinButton" type="Button" parent="UI/Control/CenterContainer/PanelContainer/VBoxContainer" unique_id=1038476424]
+layout_mode = 2
+theme_override_font_sizes/font_size = 42
+text = "JOIN FREND"
+
+[node name="StatusLabel" type="Label" parent="UI/Control/CenterContainer/PanelContainer/VBoxContainer" unique_id=1517898013]
+layout_mode = 2
+text = "WAITING FOR CONECTION"
