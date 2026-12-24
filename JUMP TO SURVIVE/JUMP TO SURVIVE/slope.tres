@@ -1,0 +1,5 @@
+[gd_resource type="PrismMesh" format=3 uid="uid://d08kfxwjyf18p"]
+
+[resource]
+left_to_right = 1.0
+size = Vector3(4, 4, 3)
