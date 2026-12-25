@@ -10,4 +10,9 @@ go command prompt
 <img width="1511" height="850" alt="image" src="https://github.com/user-attachments/assets/1a8410ab-cfec-4fb1-9e76-3d8862b38cb9" />
 and tp "ipconfig"
 check ipv4 and what ever it is type it in to the joiners laptop
-#The checkpoint are the blue squares and the finsh line is at the end
+# The checkpoint are the blue squares and the finsh line is at the end
+# the first level
+ the first level is small with a big jump and a few smaller platforms from where you have to jump from and at the end there is a checkpoint
+ <img width="394" height="522" alt="image" src="https://github.com/user-attachments/assets/5c38796f-79df-40ec-94d2-c559a6a324d3" />
+# the second level
+  the second level is lava in a criscross pattern  but there is no checkpoint
