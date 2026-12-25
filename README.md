@@ -36,3 +36,5 @@ check ipv4 and what ever it is type it in to the joiners laptop
  # the player 
  the player simple with a capsule shape and a camera 
  <img width="1633" height="668" alt="image" src="https://github.com/user-attachments/assets/2461d6a7-f61d-4b1c-9e89-74e1f8396542" />
+ # the ai usage in this around 10 % 
+  which was used to correct a mistake i was not able do
