@@ -15,4 +15,8 @@ check ipv4 and what ever it is type it in to the joiners laptop
  the first level is small with a big jump and a few smaller platforms from where you have to jump from and at the end there is a checkpoint
  <img width="394" height="522" alt="image" src="https://github.com/user-attachments/assets/5c38796f-79df-40ec-94d2-c559a6a324d3" />
 # the second level
-  the second level is lava in a criscross pattern  but there is no checkpoint
+  the second level is lava in a criscross pattern  but there is no checkpoint at the end
+  <img width="1074" height="580" alt="image" src="https://github.com/user-attachments/assets/335ef928-1c01-4899-8762-4445d018d896" />
+# the third level
+ the third level is t jumps done outside the platform 
+ <img width="1009" height="539" alt="image" src="https://github.com/user-attachments/assets/fb8eeb5a-ff5b-45cd-a5f6-027cb0ef2d16" />
