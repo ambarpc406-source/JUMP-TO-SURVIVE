@@ -33,3 +33,6 @@ check ipv4 and what ever it is type it in to the joiners laptop
  <img width="515" height="508" alt="image" src="https://github.com/user-attachments/assets/d1e74d48-635a-454e-9a44-c3600eaa0e18" />
 <img width="346" height="66" alt="image" src="https://github.com/user-attachments/assets/20aa8d0a-c20f-4e46-a5cd-5e7d4a564098" />
 <img width="730" height="384" alt="image" src="https://github.com/user-attachments/assets/fb39806e-5fc4-4bc9-9699-93a32cabd196" />
+ # the player 
+ the player simple with a capsule shape and a camera 
+ <img width="1633" height="668" alt="image" src="https://github.com/user-attachments/assets/2461d6a7-f61d-4b1c-9e89-74e1f8396542" />
